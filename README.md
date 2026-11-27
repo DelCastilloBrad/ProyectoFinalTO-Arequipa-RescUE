@@ -10,6 +10,8 @@ Simulador académico de emergencias, ambulancias, rutas y capacidad hospitalaria
 
 Con terminal del kit: `qmake ARE.pro`, `make -j4` (MinGW: `mingw32-make`), y ejecutar `ARE` (`ARE.exe` en Windows). Qt Creator suministra las rutas de bibliotecas de su kit. En Debian/Ubuntu, las dependencias equivalentes son `qtcreator qtbase5-dev qt5-qmake libqt5sql5-sqlite build-essential`.
 
+Los entregables están en [entrega/](entrega/): informe PDF, anexos con cuestionario y guion, y presentación de seis diapositivas en PDF y PowerPoint editable.
+
 ## Uso y demostración
 
 En **Despacho**, elegir EMG-00001 y despachar. Avanzar dos ticks, seleccionar la emergencia en **Emergencias** y registrar su llegada al incidente. El sistema reserva un hospital e inicia el traslado. Avanzar tres ticks y entregar el paciente. En **Cola hospitalaria**, dar de alta RES-00001. En **Reportes**, exportar CSV; en **Topología**, consultar N01–N06 y N01–N10 (sin conexión).
