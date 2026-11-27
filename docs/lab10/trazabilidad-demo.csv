@@ -1,0 +1,5 @@
+﻿"emergency_id","state","priority","category","rule_version_id","assigned_ambulance_id","hospital_id","last_outcome_reason","registered_at_t","queue_entered_at_t","assigned_at_t","at_incident_at_t","hospital_queue_entered_at_t","in_transport_at_t","completed_at_t","discharged_at_t","final_operations_count","attempt_logs_count"
+"EMG-00001","REGISTERED","HIGH","INC-A","RUL-V01","","","","0","","","","","","","","0","0"
+"EMG-00002","REGISTERED","MEDIUM","INC-B","RUL-V01","","","","0","","","","","","","","0","0"
+"EMG-00003","REGISTERED","LOW","INC-C","RUL-V01","","","","0","","","","","","","","0","0"
+"EMG-00004","COMPLETED","HIGH","INC-A","RUL-V01","AMB-01","HOSP-01","DISCHARGED","0","","0","2","","2","5","5","4","4"

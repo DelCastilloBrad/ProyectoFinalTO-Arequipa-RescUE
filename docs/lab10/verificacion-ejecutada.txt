@@ -1,0 +1,19 @@
+OK  Dijkstra: costo, desempate, origen=destino y nodo aislado
+OK  Serialización completa sin pérdida
+OK  Esquema desconocido se rechaza
+OK  Preservación de especializadas y compatibilidad
+OK  Flujo completo, reloj, rutas, entrega e idempotencia
+OK  Selección supervisada inválida no cambia recursos y queda auditada
+OK  Sin ruta ingresa a cola y conserva tick FIFO
+OK  Cola FIFO y reserva de última cama tras alta
+OK  Concurrencia: una ambulancia, dos solicitudes
+OK  Concurrencia: dos reservas sobre una cama
+OK  Cola preserva especializada para su grupo aunque BASIC ingresó antes
+OK  Cola usa básica alcanzable aunque especializada tenga ID menor
+OK  Entrega reevalúa automáticamente la ambulancia liberada
+OK  Rollback revierte modificaciones parciales
+OK  Guardas de catálogo y capacidad comprometida
+OK  Reglas nuevas no reescriben clasificación histórica
+OK  Eventos: orden, fallo atómico, reloj persistido y cancelación
+OK  CSV: BOM, 18 columnas y filtros
+RESULTADO 18 correctas, 0 fallidas

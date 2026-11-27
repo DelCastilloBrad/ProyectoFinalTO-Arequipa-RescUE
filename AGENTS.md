@@ -1,3 +1,7 @@
+# Alcance de la rama nativa Lab 10
+
+La autorización explícita del usuario de migrar a C++17/Qt para el Laboratorio 10 sustituye las restricciones de stack Java descritas abajo únicamente en esta rama. Las instrucciones de calidad, revisión independiente y trazabilidad siguen vigentes. La referencia Java se conserva en main, en Git y en docs/referencia-java/.
+
 # AGENTS.md — Arequipa RescUE (ARE)
 
 **Contrato de trabajo para agentes de IA y colaboradores del proyecto**
