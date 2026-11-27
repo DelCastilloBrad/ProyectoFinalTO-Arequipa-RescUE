@@ -26,3 +26,5 @@ Verificación ejecutada: 18 casos críticos aprobados, flujo UI aprobado y diez 
 Rama publicada y verificada: entrega/lab10-cpp del fork DelCastilloBrad/ProyectoFinalTO-Arequipa-RescUE. PDFs y PPTX finales en entrega/. No se modificó main del repositorio original.
 
 Paquete: ARE_Lab10_Cpp_Entrega.zip; incluye un único .pro, código nativo, README y entregables PDF/PPTX. Se valida CRC y compilación adicional desde la copia extraída en una ruta con espacios. El almacenamiento final del paquete se realiza al cerrar la entrega.
+
+Corrección visual posterior: el popup de QComboBox heredaba el fondo oscuro del sistema y mantenía texto azul oscuro. Se fijan fondo, texto y selección del QAbstractItemView. Verificado visualmente con paleta oscura Fusion y recompilación del ejecutable; las reglas operativas no cambian.

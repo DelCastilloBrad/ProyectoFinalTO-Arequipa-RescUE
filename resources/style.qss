@@ -16,6 +16,10 @@ QPushButton { background: #087f8c; color: white; border: none; border-radius: 5p
 QPushButton:hover { background: #076673; }
 QPushButton:pressed { background: #054b55; }
 QLineEdit, QPlainTextEdit, QComboBox, QSpinBox { background: white; border: 1px solid #cbd5e1; border-radius: 4px; padding: 7px; color: #102a43; }
+/* El popup tiene su propia paleta: fijar ambos colores evita heredar el tema oscuro del sistema. */
+QComboBox QAbstractItemView { background-color: #ffffff; color: #102a43; selection-background-color: #087f8c; selection-color: #ffffff; border: 1px solid #cbd5e1; outline: 0; }
+QComboBox QAbstractItemView::item { min-height: 26px; padding: 4px 8px; }
+QComboBox QAbstractItemView::item:selected { background-color: #087f8c; color: #ffffff; }
 QTableView { background: white; alternate-background-color: #f5f8fa; color: #102a43; border: 1px solid #dce3ed; border-radius: 5px; selection-background-color: #d3ecee; selection-color: #102f4b; }
 QTableView::item { padding: 7px; }
 QHeaderView::section { background: #e9f0f6; color: #173e62; padding: 10px 8px; font-weight: bold; border: none; border-bottom: 1px solid #cbd5e1; }
