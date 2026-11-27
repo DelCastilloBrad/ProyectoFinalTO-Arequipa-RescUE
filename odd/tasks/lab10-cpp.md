@@ -14,10 +14,15 @@ Paridad funcional: catálogos, 7 estados de emergencia, equipamiento y preservac
 - [x] Compilar .pro y verificar casos críticos y demostración.
 - [x] Revisiones independientes sobre snapshot inmutable conforme a AGENTS.
 - [x] Informe, cuestionario, seis diapositivas y guion coherentes con la implementación nativa.
-- [ ] Publicar rama, verificar GitHub y generar paquete persistente.
+- [x] Publicar rama y verificar que el árbol remoto coincide con el local.
+- [x] Generar el paquete de entrega y validar su estructura.
 
 ## Log
 Base d959b41 solo añade documentación respecto de f6eaf25; las reglas Java usadas como referencia siguen iguales. La versión híbrida anterior se conserva en su rama local. Engram/ODD global no están disponibles; se registra el contexto aquí.
 Risk: item 5 (cambio de plataforma, persistencia aislada y entrega).
 
 Verificación ejecutada: 18 casos críticos aprobados, flujo UI aprobado y diez vistas capturadas. Revisiones a ciegas sobre a53b954 y c17bbad; hallazgos reproducidos y corregidos con casos específicos. Se conserva un límite de dos rondas y no se atribuye a los jueces la revisión del fix posterior. No se trasladan cifras históricas Java a esta entrega.
+
+Rama publicada y verificada: entrega/lab10-cpp del fork DelCastilloBrad/ProyectoFinalTO-Arequipa-RescUE. PDFs y PPTX finales en entrega/. No se modificó main del repositorio original.
+
+Paquete: ARE_Lab10_Cpp_Entrega.zip; incluye un único .pro, código nativo, README y entregables PDF/PPTX. Se valida CRC y compilación adicional desde la copia extraída en una ruta con espacios. El almacenamiento final del paquete se realiza al cerrar la entrega.
